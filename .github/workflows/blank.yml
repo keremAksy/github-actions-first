@@ -1,0 +1,16 @@
+name: First Workflow
+
+#Which events will trigger our workflow
+on: [workflow_dispatch, push]
+
+jobs:
+  first-job: 
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print greeting
+        run: echo "Hello World!" 
+      - name: Print goodby step
+        run: echo "Good By !"
+        
+        
+
